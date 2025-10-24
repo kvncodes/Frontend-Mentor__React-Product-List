@@ -1,0 +1,118 @@
+/* Red-hat-text-regular - */
+@font-face {
+	font-display: swap;
+	font-family: "Red Hat Text";
+	font-style: normal;
+	font-weight: 400;
+	src: url("./assets/fonts/RedHatText-VariableFont_wght.ttf")
+		format("truetype");
+}
+/* Red-hat-text-600 - */
+@font-face {
+	font-display: swap;
+	font-family: "Red Hat Text";
+	font-style: normal;
+	font-weight: 600;
+	src: url("./assets/fonts/RedHatText-VariableFont_wght.ttf")
+		format("truetype");
+}
+/* Red-hat-text-700 - */
+@font-face {
+	font-display: swap;
+	font-family: "Red Hat Text";
+	font-style: normal;
+	font-weight: 700;
+	src: url("./assets/fonts/RedHatText-VariableFont_wght.ttf")
+		format("truetype");
+}
+
+@layer reset {
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	* {
+		margin: 0;
+		padding: 0;
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		html {
+			interpolate-size: allow-keywords;
+		}
+	}
+
+	img,
+	picture,
+	video,
+	canvas,
+	svg {
+		display: block;
+		max-width: 100%;
+	}
+
+	input,
+	button,
+	textarea,
+	select {
+		font: inherit;
+	}
+
+	p,
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		overflow-wrap: break-word;
+	}
+
+	p {
+		text-wrap: pretty;
+	}
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		text-wrap: balance;
+	}
+}
+
+:root {
+	--clr-red-400: hsl(14, 86%, 42%);
+	--clr-green-400: hsl(159, 69%, 38%);
+
+	--clr-rose-neutral-100: hsl(20, 50%, 98%);
+	--clr-rose-neutral-200: hsl(13, 31%, 94%);
+	--clr-rose-neutral-400: hsl(14, 25%, 72%);
+	--clr-rose-neutral-500: hsl(7, 20%, 60%);
+	--clr-rose-neutral-600: hsl(12, 20%, 44%);
+	--clr-rose-neutral-800: hsl(14, 65%, 9%);
+
+	--ff-base: "Red Hat Text";
+
+	--fs-base: 1rem;
+
+	--fw-base: 400;
+	--fw-strong: 600;
+	--fw-bold: 700;
+
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	font-family: var(--ff-base);
+	font-size: var(--fs-base);
+	font-weight: var(--fw-base);
+	line-height: 1.6;
+	background-color: var(--clr-rose-neutral-100);
+	min-height: 100dvh;
+}
